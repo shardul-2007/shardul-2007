@@ -130,6 +130,21 @@ I'm continuously learning by building practical projects, collaborating with dev
 
 </div>
 
+### Kaggle Badges
+
+<p align="left">
+  <img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2F163e0f27360ae958da99dde2a68f7e00%2FBadge-46.svg?generation=1727468408101916&amp;alt=media" width="110" alt="Kaggle Badge 1" />
+  <img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2F9c37cceb9f493bb678dd909e988b1456%2FBadge-1.svg?generation=1727462477436270&amp;alt=media" width="110" alt="Kaggle Badge 2" />
+  <img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2F09e1f99bdf3222934ad7769409ec3f6d%2FBadge-26.svg?generation=1727468059623106&amp;alt=media" width="110" alt="Kaggle Badge 3" />
+  <img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2F7567026dd0c594f1193b49a98a976056%2FBadge-35.svg?generation=1727468213893504&amp;alt=media" width="110" alt="Kaggle Badge 4" />
+  <img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F10489106%2F8235ef48b7e37d36d6e081d112f303de%2FBadge-62.svg?generation=1758039755687969&amp;alt=media" width="110" alt="Kaggle Badge 5" />
+  <img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F10489106%2Fef135f20e49c369cebff513ac3c96eed%2F5-Day_AI_Agents_Intensive_Badge.svg?generation=1763052133996110&amp;alt=media" width="110" alt="5-Day AI Agents Intensive Badge" />
+</p>
+
+[View my Kaggle profile](https://www.kaggle.com/)
+
+---
+
 [![Naukri Campus Young Turks 2026 — Merit](https://img.shields.io/badge/Naukri_Campus-Young_Turks_2026_Merit-ffc857?style=for-the-badge)](https://www.linkedin.com/in/shardul-parihar/details/certifications/)
 [![Microsoft Azure](https://img.shields.io/badge/Microsoft-Azure_for_SAP_Workloads_Specialty-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://www.linkedin.com/in/shardul-parihar/details/certifications/)
 [![Google AI Agents](https://img.shields.io/badge/Google-5--Day_AI_Agents_Intensive-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://www.linkedin.com/in/shardul-parihar/details/certifications/)
