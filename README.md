@@ -79,10 +79,7 @@ I'm continuously learning by building practical projects, collaborating with dev
 | Project | What it does |
 |---|---|
 | **[SentinelMesh](https://github.com/shardul-2007/SentinelMesh)** | Enterprise agent governance with deterministic policy enforcement, cryptographic evidence and blockchain anchoring. [Live demo](https://sentinelmesh-five.vercel.app) |
-| **[DockFleet](https://github.com/shardul-2007/Dockfleet)** | Self-healing local container orchestrator for deploying, monitoring and recovering Docker services. |
-| **[Truxify](https://github.com/shardul-2007/Truxify)** | Broker-free freight marketplace concept combining mobile development, ML and blockchain. |
 | **[CivicOS](https://github.com/shardul-2007/civicos)** | AI-powered municipal platform focused on interoperability between fragmented civic services. [Live demo](https://civicos-beta.vercel.app) |
-| **[AdapTQ](https://github.com/shardul-2007/adaptq)** | C++17 vector-quantization engine exploring KV-cache memory reduction for LLM inference. |
 | **[MetroMate GPT](https://github.com/shardul-2007/MetroMate-GPT)** | Privacy-conscious urban mobility assistant for trip comparison and commute expense tracking. |
 
 [Explore all repositories →](https://github.com/shardul-2007?tab=repositories)
